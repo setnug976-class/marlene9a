@@ -1,0 +1,136 @@
+body {
+    background-color: rgb(255, 255, 182);
+}
+
+header {
+    background-color: hotpink;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    border-radius: 0 40px 0 40px;
+    border-left: 10px solid rgb(255, 175, 243);
+    border-right: 10px solid rgb(255, 175, 243);
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+nav ul li a :hover {
+    color: #ff99d4;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration: rgb(235, 188, 0)
+}
+
+a button {
+    background-color: rgb(255, 255, 152);
+    color: #ff99d4;
+    padding: 8px 30px;
+    border-left: 4px solid rgb(255, 255, 203);
+    border-radius: 12px, 12px;
+    border-right: 4px solid rgb(255, 255, 203);
+}
+a button {
+    background-color: #FEFDCA;
+    color: #ff78d2;
+    padding: 8px 30px;
+    border-left: #d6fbff;
+    border-right: #abf7ff;    
+}
+a button:hover {
+    background-color: #ffc0ea;
+}
+
+.logo img {
+    width: 120px;
+}
+#hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+}
+
+.left hero img {
+    width: 60%;
+}
+
+.left-hero:hover {
+    transform: scale(1.1);
+    transition: all ease-in-out .3s;
+}
+
+.right-hero h1 {
+    font-size: 56px;
+    color: #ff78d2;
+    background-image: linear-gradient(to right, rgb(250, 197, 255), white);
+    padding: 12px 35px;
+    border-left: 16px solid #ff99d4;
+    border-radius: 0 0 0 30px;
+}
+#about h1{
+    color:#ff7cd3;
+}
+.left-about {
+    width: 60px;
+}
+.card {
+    background-color: #ff99d4;
+    padding: 20px;
+    flex: 1;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 300px;
+    margin-top: 30px;
+    border-left: 20px;
+    border-radius: 0 0 0 40px;
+    box-shadow: 8px 8px 10px #ecb0ea;
+}
+
+.card:hover {
+    transform: scale(.8)
+    transition all ease-in-out .8;
+}
+
+Projects {
+    background-color: hotpink;
+    padding: 40px;
+}
+
+#projects h1 {
+    color: #ff7cd3;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.card img {
+    width: 200px;
+}
+
+#contact {
+    background-image: linear-gradient(to right, #ffe9f8 , rgb(255, 141, 211));
+    padding: 40px;
+    display: flex;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+#contact h1 {
+        color: #ff7cd3;
+        width: 150px
+}
+.left-contact {
+    width: 50%;
+}
